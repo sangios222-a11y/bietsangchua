@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🔥 Hack Free Fire - Headshot Menu Pro Max 🔥</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #000000, #111111, #1a1a1a);
+      color: white;
+      padding: 30px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: #121212;
+      border: 3px solid #00ffcc;
+      border-radius: 20px;
+      box-shadow: 0 0 20px #00ffff;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 36px;
+      background: linear-gradient(90deg, red, yellow, lime, cyan, magenta);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 10px white;
+      margin-bottom: 20px;
+    }
+
+    .tabs {
+      display: flex;
+      justify-content: space-around;
+      margin-bottom: 20px;
+      border-bottom: 2px dashed #00ffff;
+    }
+
+    .tab {
+      padding: 10px 20px;
+      cursor: pointer;
+      background-color: #222;
+      border-radius: 10px 10px 0 0;
+      color: white;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .tab:hover, .tab.active {
+      background: linear-gradient(45deg, #ff00ff, #00ffff);
+      color: black;
+    }
+
+    .content {
+      display: none;
+      padding: 20px;
+      border-radius: 0 0 15px 15px;
+      border: 2px dashed #00ffff;
+    }
+
+    .content.active {
+      display: block;
+      animation: fadeIn 0.5s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .feature {
+      background: #1f1f1f;
+      margin-bottom: 15px;
+      padding: 10px 20px;
+      border-left: 5px solid #00ffcc;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #00ffff70;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .feature label {
+      font-weight: bold;
+      color: #00ffcc;
+      font-size: 18px;
+    }
+
+    /* Switch CSS */
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 50px;
+      height: 24px;
+    }
+
+    .switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: #ccc;
+      transition: .4s;
+      border-radius: 24px;
+    }
+
+    .slider:before {
+      position: absolute;
+      content: "";
+      height: 18px;
+      width: 18px;
+      left: 3px;
+      bottom: 3px;
+      background-color: white;
+      transition: .4s;
+      border-radius: 50%;
+    }
+
+    input:checked + .slider {
+      background-color: #00ffcc;
+    }
+
+    input:checked + .slider:before {
+      transform: translateX(26px);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🔥 MENU FREE FIRE - NGO TAN SANG🔥 </h1>
+    <div class="tabs">
+      <div class="tab active" data-tab="intro">Giới Thiệu</div>
+      <div class="tab" data-tab="features">Chức Năng</div>
+      <div class="tab" data-tab="settings">Cài Đặt</div>
+      <div class="tab" data-tab="about">Thông Tin</div>
+    </div>
+
+    <div class="content active" id="intro">
+      <div class="feature"><strong>⚠️ Cảnh Báo:</strong> Đây là bản hỗ trợ kéo tâm nên ban đéo phải tao</div>
+      <div class="feature">Bấm vào các tab để bật tắt chức năng, cực kỳ dễ dùng</div>
+    </div>
+
+    <!-- CHỈ PHẦN NÀY ĐƯỢC THAY ĐỔI THEO YÊU CẦU -->
+    <div class="content" id="features">
+      <div class="feature">
+        <label for="aimbot">aimbot</label>
+        <label class="switch">
+          <input type="checkbox" id="aimbot">
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="feature">
+        <label for="aimlock">aimlock</label>
+        <label class="switch">
+          <input type="checkbox" id="aimlock">
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="feature">
+        <label for="headshot">headshot</label>
+        <label class="switch">
+          <input type="checkbox" id="headshot">
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="feature">
+        <label for="norecoil">norecoil</label>
+        <label class="switch">
+          <input type="checkbox" id="norecoil">
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="feature">
+        <label for="aim">aim</label>
+        <label class="switch">
+          <input type="checkbox" id="aim">
+          <span class="slider"></span>
+        </label>
+      </div>
+    </div>
+    <!-- HẾT PHẦN THAY ĐỔI -->
+
+    <div class="content" id="settings">
+      <div class="feature"><strong>🎨 Giao Diện:</strong> Tùy chỉnh màu sắc.</div>
+      <div class="feature"><strong>💾 Auto Lưu Cài Đặt</strong> </div>
+    </div>
+
+    <div class="cont
